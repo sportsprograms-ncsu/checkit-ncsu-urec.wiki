@@ -1,0 +1,1 @@
+Installation and setup for the checkit-ncsu-urec application is very similar to setting up the checkit-blueoak application. Please follow the [checkit-blueoak Setup and Local Deployment wiki](https://github.com/PointSource/checkit-blueoak/wiki/Setup-and-Local-Deployment) for details on setting up the application, keeping in mind the changes below.
