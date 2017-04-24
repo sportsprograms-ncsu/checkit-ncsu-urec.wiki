@@ -4,7 +4,7 @@ This document covers the different components of the application from a technica
 
 # Installation and Setup Guide
 
-Click here to view the Installation and Setup Guide for local development.
+[Click here](https://github.com/sportsprograms-ncsu/checkit-ncsu-urec/wiki/Installation-and-Setup-Guide) to view the Installation and Setup Guide for local development.
 
 # Managing Access to the Application
 
