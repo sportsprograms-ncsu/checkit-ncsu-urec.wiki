@@ -4,7 +4,7 @@
 
 The information below covers initial setup for the CheckIT NCSU UREC application (referred to as the CheckIT application below), starting with a fresh copy of the checkit-ncsu-urec repository, setting up Google credentials, and creating a MongoDB instance. Preparing the application for local web deployment is also outlined. Deploying a production version of the application requires hosting the database and application online and publishing the application. Details on deploying the checkit-ncsu-urec application can be found in the [deployment](https://github.com/sportsprograms-ncsu/checkit-ncsu-urec/wiki/Technical-Documentation#deployment) section of the Technical Documentation.
 
-***Note:*** Please contact NC State University Recreation professional staff for access to the master account for the CheckIT NCSU UREC application.
+***Note:*** *Please contact NC State University Recreation professional staff for access to the master account for the CheckIT NCSU UREC application.*
 
 # Initial Setup for Local Development
 
